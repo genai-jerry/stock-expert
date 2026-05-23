@@ -1,0 +1,19 @@
+I would like to build an Agentic system that enables someone to decide on purchase of a stock based on its real time research. 
+The user should be able to specify an industry of interest to an agent and get to know the relevant public companies in the news in that industry. The user should also be able to lookup the stock performance for each of the companies and then compare and make a comparison and recommend the stocks based on their likelihood for growth in the period that user chooses. 
+The agent should take necessary inputs from user for aspects that it is not clear about and needs inputs.
+
+Technical Inputs:
+Use open source tools like Langgraph and Langchain. 
+Enable LLM's to be configured through environment variables. 
+For searching of web and getting company buzz, use TAVILY and XAi 
+For stock details use Zerodha 
+
+The code should mock out each of these external systems and enable through configurations in the environment variable.  If enabled, the tool should use real external systems.
+Refer to the attached image with the diagram for the agent graph.
+
+User Interface:
+Build an elegant front end for the users. Users should be able to provide the industry of their interest as input. The UI should also allow the user to answer any questions that the agent must be having.
+Technology:
+Use React to build the frontend
+
+Create a complete prompt for developing this application using Claude Code
